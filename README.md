@@ -1,11 +1,14 @@
 # 👋 Hi there, I'm Sajib Kumar  
 
-### 💻 Frontend Developer | 🌱 Currently Learning React  
+### 💻 Frontend Developer |  Currently Learning React  
 I’m passionate about creating beautiful, responsive web applications using modern technologies.  
 I love to learn, experiment, and grow as a developer every single day!
 
 ---
+### 🌐 Portfolio
+Check out my projects and work here: [Portfolio](https://portfoliobysajibjrk.netlify.app/)
 
+---
 ### 🛠️ Skills & Tools
 ![HTML](https://img.shields.io/badge/-HTML5-orange?style=flat&logo=html5)
 ![CSS](https://img.shields.io/badge/-CSS3-blue?style=flat&logo=css3)
